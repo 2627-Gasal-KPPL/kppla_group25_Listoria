@@ -19,5 +19,5 @@ Waterfall. Ruang lingkup aplikasi Listoria kecil dan seluruh fitur utamanya suda
 | 1 | Plan | 01_plan.md |
 | 2 | Requirements dan Use Case | 02_requirements.md dan 03_use_case/ |
 | 3 | Design | 04_design.md |
-| 4 | Code dan Testing | todo.py dan 05_testing.md |
-| 5 | Slides | slides.pdf |
+| 4 - 6 | Code dan Testing | todo.py dan 05_testing.md |
+| 7 | Slides | slides.pdf |
